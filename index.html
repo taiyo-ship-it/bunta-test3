@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スマホ分太 - 強力接続版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app" class="status-waiting">
+        <header>
+            <h1>スマホ分太 (自動探索)</h1>
+            <button id="connectBtn">体重計を検索して接続</button>
+        </header>
+
+        <main>
+            <div id="statusLog" class="log-area">準備完了: ボタンを押してください</div>
+
+            <div class="display-area">
+                <p class="label">重量</p>
+                <div id="weightDisplay">--.-- <span class="unit">kg</span></div>
+                <p class="debug-info">受信データ(Raw): <span id="rawVal">0</span></p>
+            </div>
+
+            <div class="rank-area">
+                <p class="label">規格 (ランク)</p>
+                <div id="rankDisplay">--</div>
+            </div>
+            
+            <div class="info-area">
+                <p>S: 〜50kg | M: 50〜70kg | L: 70kg〜</p>
+            </div>
+
+            <div class="settings-area">
+                <h3>⚙️ 調整オプション</h3>
+                <label>計算モード:</label>
+                <select id="calcMode">
+                    <option value="div20" selected>RENPHO標準 (÷20)</option>
+                    <option value="div100">一般標準 (÷100)</option>
+                    <option value="div10">少数1桁 (÷10)</option>
+                    <option value="div1">そのまま (÷1)</option>
+                </select>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
